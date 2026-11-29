@@ -31,7 +31,7 @@ export function DashboardPage() {
             <span className="h-1.5 w-1.5 rounded-full bg-success" />
             <span className="font-mono text-[11px] uppercase tracking-[0.08em] text-ink-400">
               workspace overview
-            </span>
+            </span>ss
           </div>
           <h1 className="text-[30px] font-semibold leading-none tracking-[-0.6px]">Good to see you Kittu Tomar</h1>
           <p className="text-[14px] text-ink-600 dark:text-ink-400 mt-2">

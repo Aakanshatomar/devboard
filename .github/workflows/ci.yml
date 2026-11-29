@@ -69,7 +69,7 @@ jobs:
         working-directory: backend
 
       - name: Check Formatting
-        run: got fmt ./...
+        run: go fmt ./...
         working-directory: backend
 
       - name: Run Tests

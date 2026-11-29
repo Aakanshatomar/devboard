@@ -82,8 +82,8 @@ jobs:
           working-directory: backend
           version: latest
   
-   deploy:
-        needs: [frontend, backend]
-        uses: .github/workflows/cd.yml
-        secrets: inherit
+  deploy:
+       needs: [frontend, backend]
+       uses: .github/workflows/cd.yml
+      secrets: inherit
         

@@ -1,6 +1,6 @@
 name: CD
 
-On:
+on:
   workflow_run:
     workflows: ["CI"]
     types:
